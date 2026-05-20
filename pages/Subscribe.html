@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>הצטרפו-למנוי</title>
+    <link href="../css/subscribe.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="linkLogo">
+        <nav class="topnav">
+            <a class="link" href="index.html">דף הבית</a>
+            <div id="hoverDiv">
+            <a class="link" href="beforeComming.html">לקראת ביקורך</a>
+                <div id="dropdown">
+                <a href="prices.html">מחירון</a><hr>
+                <a href="prices.html#placeLink">הזמנת כרטיסים</a><hr>
+                <a href="timeOfOperation.html">שעות פתיחה</a><hr>
+                <a href="timeOfOperation.html#placeLink">דרכי הגעה</a>
+            </div></div>
+            <a class="link" href="Contact.html">צור קשר</a>
+            <a class="link" href="Subscribe.html">הירשם למנוי</a>
+    </nav>
+            <img id="logo" src="../image/לוגו.gif">
+        </div>
+    </header>
+    <div class="conteiner">
+    <h1>הצטרפו אלינו...</h1>
+    <form action="afterSubscribe.html" method="get" target="_self" >
+        <label for="name">שם פרטי:<span id="required">*</span></label><br/>
+        <input name="name" id="name" type="text" required placeholder="מהו שמך?"/><br/>
+        <label for="name">שם משפחה:<span id="required">*</span></label><br/>
+        <input name="name" id="name" type="text" required placeholder="מהו שם משפחתך?"/><br/> 
+        <label for="email">כתובת אימייל: <span id="required">*</span></label><br/>
+        <input name="email" id="email" type="email" required placeholder="מהי כתובת האימייל שלך?"/><br/>
+        <label for="telNum">מספר טלפון:<span id="required">*</span></label><br/>
+        <input name="telNum" id="telNum" type="tel" required minlength="7" maxlength="10" placeholder="מהו מספר הטלפון שלך?"/><br/>
+        <label for="pass">הכנס סיסמה:<span id="required">*</span></label><br/>
+        <input name="pass" id="pass" type="password" required placeholder=" בחר סיסמה משלך... " /><br>
+        <label for="pass">אימות סיסמה:<span id="required">*</span></label><br/>
+        <input name="kpass" id="kpass" type="password" required placeholder="הכנס שוב את הסיסמה שבחרת... " /><br>
+        <label for="pass"> תאריך לידה:</label><br/>
+        <input name="leda" id="leda" type="date" /><br>
+        <label for="typeSub">בחר סוג מנוי:<span id="required">*</span></label><br/>
+        <select id="typeSub" required>
+        <option value="">(בחר)</option>
+        <option value="1">יחידני (מבוגר)</option>
+        <option value="1">ל-2 מבוגרים ו-1 ילד</option>
+        <option value="1">ל-2 מבוגרים ו-3 ילדים</option>
+        <option value="1">ל-2 מבוגרם ו-5 ילדים</option>
+        <option value="1">ל-4 מבוגרם ו-4 ילדים</option>
+        </select><br/>
+        <label for="validitySub">בחר תוקף מנוי:<span id="required">*</span></label><br/>
+        <select id="validitySub" required >
+        <option value="">(בחר)</option>
+        <option value="1">חודשי</option>
+        <option value="1">חצי שנתי</option>
+        <option value="1">שנתי</option>
+        <option value="1">דו שנתי</option>
+        </select><br/>
+        <label for="rp"> האם ברצונך להירשם לניוזלטר הגן?</label>
+        <input name="rp" id="rp" type="checkbox"value="" /><br/>
+        <span class="buttons">
+        <input type="reset" value="מחק נתונים"/>
+        <input type="submit" value="שלח נתונים"/>
+        </span>
+    </form>
+    </div>
+</body>
+</html>

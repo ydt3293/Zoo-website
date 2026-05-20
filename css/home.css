@@ -1,0 +1,174 @@
+header{
+    position: sticky;
+    top: 0%;
+
+}
+#logo{
+    height: 7rem;
+    margin-left: 2vw;
+    width: auto;
+    float: left;
+}
+.topnav{
+    text-align: center;
+    font-size: 2rem;
+    padding: 1%;
+    display: flex;
+    justify-content: center;
+    gap:5vw;
+    margin-left: 15rem;
+}
+.link{
+    flex: end;
+    color: #5a2609;
+    text-decoration: none;
+}
+.linkLogo{
+    background-color:rgb(30 255 0 / 24%);
+    /* display: flex;
+    justify-content: flex-end;
+    flex-direction: row;
+    flex-wrap: nowrap; */
+    align-content: center;
+    align-items: center;
+}
+
+#hoverDiv{
+    position: relative;
+}
+#dropdown{
+    display: none;
+    position: absolute;
+    color: black;
+    background-color: rgb(134, 250, 211);
+    width: 9.375rem;
+    font-size: 1.25rem;
+}
+#hoverDiv:hover #dropdown{
+    display: block;
+}
+/* עד כאן header */
+
+body{
+    background-color: #cfffd0;
+}
+.zooVideo{
+    height: 91vh;
+    width: auto;
+}
+p{
+    font-size: 2rem;
+}
+#pisvid{
+    display: flex;
+    text-align: center;
+}
+#p1{
+    padding-left: 3rem;
+    margin-top: 4rem;
+}
+#p2{
+    padding-right: 1.5rem;
+}
+#p3{
+    text-align:center ;
+}
+
+
+
+
+
+
+
+
+
+
+
+    /* #negishut {
+        position: fixed;
+        background-color: rgb(0, 0, 0);
+        color: aliceblue;
+        border: rgb(0, 0, 0), solid;
+        border-radius: 13px;
+        height: 41px;
+        width: 70px;
+        text-align: center;
+        right: -2%;
+        margin: 1%;
+     }
+     
+     #negishut:hover {
+        cursor: pointer;
+     } */
+
+ 
+
+
+
+
+#textChat {
+    position: fixed;
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    border-radius: 13px;
+    height: 2rem;
+    width: 1.5rem;
+    text-align: center;
+    left: 2rem;
+    bottom: 11.5rem;;
+}
+#iconChat {
+    color: black;
+    position: fixed;
+    text-align: center;
+    left: 0.5vw;
+    bottom: 17vh;
+font-size: 4rem;
+}
+
+.container { 
+display: flex;
+justify-content: center; 
+align-items: center; 
+min-height: 100vh;
+}
+
+.footLogo {
+max-width: 18.75rem;
+max-height: 12.5rem;
+}
+
+@media(max-width:768px){
+    nav{
+        flex-wrap:wrap;
+
+    }
+
+    p{
+        font-size: 1rem;
+    }
+    header{
+        background-color: #5b8b7a; 
+        color: black;
+    }
+}
+@media(max-width:480px){
+    nav{
+        flex-wrap: wrap;
+        gap: 2%;
+        
+    }
+    .logo2{
+        width: 100%;
+    }
+    .a{
+        width: 100%;
+    }
+    .div1{
+        width: 50%; 
+    }
+    .zooVideo{
+        height: 20rem;
+        width: auto;
+    }
+}

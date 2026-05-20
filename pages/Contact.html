@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>צור-קשר</title>
+    <link href="../css/Contact.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="linkLogo">
+        <nav class="topnav">
+            <a class="link" href="index.html">דף הבית</a>
+            <div id="hoverDiv">
+            <a class="link" href="beforeComming.html">לקראת ביקורך</a>
+                <div id="dropdown">
+                <a href="prices.html">מחירון</a><hr>
+                <a href="prices.html#placeLink">הזמנת כרטיסים</a><hr>
+                <a href="timeOfOperation.html">שעות פתיחה</a><hr>
+                <a href="timeOfOperation.html#placeLink">דרכי הגעה</a>
+            </div></div>
+            <a class="link" href="Contact.html">צור קשר</a>
+            <a class="link" href="Subscribe.html">הירשם למנוי</a>
+    </nav>
+            <img id="logo" src="../image/לוגו.gif">
+        </div>
+    </header>
+    <div class="conteiner">
+    <h1>אנחנו כאן בשבילך...</h1>
+    <form action="afterConact.html" method="get" target="_self" >
+        <label for="name">שם:<span id="required">*</span></label><br/>
+        <input name="name" id="name" type="text" required placeholder="מהו שמך?"/><br/>
+        <label for="email">כתובת אימייל: <span id="required">*</span></label><br/>
+        <input name="email" id="email" type="email" required placeholder="מהי כתובת האימייל שלך?"/><br/>
+        <label for="telNum">מספר טלפון:<span id="required">*</span></label><br/>
+        <input name="telNum" id="telNum" type="tel" required placeholder="מהו מספר הטלפון שלך?"/><br/>
+        <label for="message">הודעה<span id="required">*</span></label><br/>
+        <textarea name="message" id="message" required placeholder="כתוב את ההודעה שלך..."style="width: 90%; height: 136px;"></textarea><br/>
+        <label for="rp"> האם ברצונך להירשם לניוזלטר הגן?</label>
+        <input name="rp" id="rp" type="checkbox"value="" /><br/>
+        <span class="buttons">
+        <input type="reset" value="מחק נתונים"/>
+        <input type="submit" value="שלח נתונים"/>
+        </span>
+    </form>
+    </div>
+</body>
+</html>

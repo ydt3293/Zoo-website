@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>מחירון כרטיסים</title>
+    <link href="../css/prices.css" rel="stylesheet">
+</head>
+<body>   
+    <header>
+        <div class="linkLogo">
+        <nav class="topnav">
+            <a class="link" href="index.html">דף הבית</a>
+            <div id="hoverDiv">
+            <a class="link" href="beforeComming.html">לקראת ביקורך</a>
+                <div id="dropdown">
+                    <a href="prices.html">מחירון</a><hr>
+                    <a href="prices.html#placeLink">הזמנת כרטיסים</a><hr>
+                    <a href="timeOfOperation.html">שעות פתיחה</a><hr>
+                    <a href="timeOfOperation.html#placeLink">דרכי הגעה</a>
+            </div></div>
+            <a class="link" href="Contact.html">צור קשר</a>
+            <a class="link" href="Subscribe.html">הירשם למנוי</a>
+        </nav>
+            <img id="logo" src="../image/לוגו.gif">
+        </div>
+    </header>
+
+    <div id="tableImg">
+    <div id="animalls">
+        <img class="animall" id="lion" src="../image/מחירון - אריה.jpg" alt="אריה אסייתי">
+        <div id="lionText" class="text">אריה אסייתי מתרפק על עצי הגן<br>freePic@</div>
+        <img class="animall" id="fox"  src="../image/מחירון -שועל.webp" alt="שועלי פנק">
+        <div id="foxText" class="text">שועלי פנק נחים בגן<br>safartPhotos@</div>
+        <img class="animall" id="bear" src="../image/מחירון - דוב.jpg" alt="דוב חום סורי">
+        <div id="bearText" class="text">דוב חום סורי מתהלך לאיטו<br>safartPhotos@</div>
+        <img class="animall" id="monkey" src="../image/מחירון - קוף.jpg" alt="קופי מלברוק">
+        <div id="monkeyText" class="text">קופי מלברוק נהנים מהמבקרים בגן<br>freePic@</div>
+    </div>
+    <div id="price">    
+    <span class="title">מחירון:</span>
+    <table>
+        <thead>
+             <th></th>
+             <th>מחיר בקופה:</th>
+             <th>מחיר לנרשמים באתר:</th>
+        </thead>
+        <tbody>
+            <tr>
+            <td>מבוגר</td>
+            <td>109 ש"ח</td>
+            <td>99 ש"ח</td>
+            </tr>
+
+            <tr>
+            <td>ילד (עד גיל 18)</td>
+            <td>85 ש"ח</td>
+            <td>75 ש"ח</td>
+            </tr>
+
+            <tr>
+            <td>תינוק (מתחת גיל 2)</td>
+            <td>הכניסה חינם</td>
+            <td>הכניסה חינם</td>
+            </tr>
+
+            <tr>
+            <td>סטודנט/גמלאי </td>
+            <td>85 ש"ח</td>
+            <td>75 ש"ח</td>
+            </tr>
+
+            <tr>
+            <td>מפוני הדרום/הצפון - מבוגר </td>
+            <td>49 ש"ח</td>
+            <td>49 ש"ח</td>
+            </tr>
+
+            <tr>
+            <td>מפוני הדרום/הצפון - ילד </td>
+            <td>39 ש"ח</td>
+            <td>39 ש"ח</td>
+            </tr>
+            
+        </tbody>
+    </table>   
+
+    <div class="ticket"  id="placeLink">
+    <span class="title" >הזמנת כרטיסים:</span>
+    <form action="tickets.html" mthod="get" target="_self">
+        <div id = together>
+            <div class="labels">
+                <label for="name">שם:</label> <br/>
+                <label for="email">כתובת אימייל:<span id="required">*</span></label><br/>
+                <label for="countAdulte">הכנס כמות כרטיסים ל-מבוגר:</label><br/>
+                <label for="countChild">הכנס כמות כרטיסים ל-ילד:</label><br/>
+                <label for="countStudent">הכנס כמות כרטיסים ל-סטודנט \ גמלאי \ נכה:</label>
+            </div>
+            <div class="inputs">
+                <input name="name" id="name" type="text" placeholder="מהו שמך?"/><br/>
+                <input name="email" id="email" type="email" required placeholder="מהי כתובת האימייל שלך?"/><br/>
+                <input name="countAdulte" id="count" type="number" placeholder="הכנס כמות" /><br>
+                <input name="countChild" id="count" type="number" placeholder="הכנס כמות" /><br>
+                <input name="countStudent" id="count" type="number" placeholder="הכנס כמות" />
+            </div>
+        </div>
+        <div>
+            <br><label for="mefunim"> האם הנכם מפוני הדרום \ הצפון?</label>
+            <input name="mefunim" id="mefunim" type="checkbox"value="" /><br/>
+            <span>במידה והכנסתם כמות כרטיסים לסטודנט \ גמלאי \ נכה או שהנכם מפוני הדרום \ הצפון -<br> יש להציג תעודה מזהה בכניסה.</span><br>
+            <input type="submit" value="שלח נתונים" id="button"><br/>
+            <span>כעת ישלח לכתובת המייל שהזנת קובץ עם פרטי הכרטיסים, יש להציגו בכניסה.<br>תהנו!</span>
+        </div>    </div>
+
+        </form>
+    </div>
+</div>
+</body>
+</html>

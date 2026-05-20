@@ -1,0 +1,85 @@
+/* header */
+header{
+    position: sticky;
+    top: 0%;
+
+}
+#logo{
+    height: 7rem;
+    margin-left: 2vw;
+    width: auto;
+    float: left;
+}
+.topnav{
+    text-align: center;
+    font-size: 2rem;
+    padding: 1%;
+    display: flex;
+    justify-content: center;
+    gap:5vw;
+    margin-left: 15rem;
+}
+.link{
+    flex: end;
+    color: #5a2609;
+    text-decoration: none;
+    text-shadow: 1px 1px 1px rgb(94 44 15);
+
+}
+.linkLogo{
+    background-color:rgb(30 255 0 / 24%);
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content: center;
+    align-items: center;
+}
+
+#hoverDiv{
+    position: relative;
+}
+#dropdown{
+    display: none;
+    position: absolute;
+    color: black;
+    background-color: rgb(134, 250, 211);
+    width: 9.375rem;
+    font-size: 1.25rem;
+}
+#hoverDiv:hover #dropdown{
+    display: block;
+}
+/* header עד כאן  */
+body{
+    background-color: #cfffd0;
+}
+
+#coverPage{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 2vh;
+    gap: 5rem;
+}
+.page{
+    margin-left: 2vh;
+    width: 24%;
+    height: auto;
+    background-color:rgb(180 255 154);
+    text-align: center;
+    border:rgb(180 255 154) solid;
+}
+.pic{
+    width: 100%;
+    height: auto;
+}
+p{
+    font-size: 1.5vw;
+}
+a{
+    color: black;
+    text-decoration: none;
+}
+h3{
+    font-size: 3vh;
+}
